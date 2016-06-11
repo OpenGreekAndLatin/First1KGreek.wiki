@@ -2,12 +2,14 @@ Hallo everybody and thank you so much for helping out with this repository!
 
 Here is a little list of things to remember while working on a file, which will NOT show up when running the hook test since they don't affect CTS-compliance:
 
-- Check that <langUsage> only contains the MAIN language of the text. We are ignoring footnotes, so except for translations and maybe some commentaries, all files should have ONE main language, either 
- <language ident="grc">Greek</language>
+- Check that `<langUsage>` in the header only contains the MAIN language of the text. We are ignoring footnotes, so except for translations and maybe some commentaries, all files should have ONE main language, either 
+ `<language ident="grc">Greek</language>`
 or
- <language ident="lat">Latin</language>.
+ `<language ident="lat">Latin</language>`.
 
 - Check or add a link to a scan of this text in the header between the closing tags </monogr> and </biblStruct>, e.g.:
+```xml
 </monogr>
   <ref target="https://books.google.de/books?id=rhwaAQAAIAAJ">Google Books</ref>
 </biblStruct>    
+```
