@@ -5,7 +5,7 @@ The general process of working on a file (using the command line) in this reposi
 - Pick or create a issue on GitHub about the file you'll be working on and assign it to yourself.
 - After having the repository cloned (once)     
     `git clone https://github.com/OpenGreekAndLatin/First1KGreek.git`  
-or your master branch updated to the latest version, 
+or your master branch updated to the latest version,     
     `git checkout master`  
     `git pull origin master`  
 create a branch and switch to it.  
