@@ -7,7 +7,7 @@ Here is a little list of things to remember while working on a file, which will 
 or
  `<language ident="lat">Latin</language>`.
 
-- Check or add a link to a scan of this text in the header between the closing tags </monogr> and </biblStruct>, e.g.:
+- Check or add a link to a scan of this text in the header between the closing tags `</monogr>` and `</biblStruct>`, e.g.:
 ```xml
 </monogr>
   <ref target="https://books.google.de/books?id=rhwaAQAAIAAJ">Google Books</ref>
