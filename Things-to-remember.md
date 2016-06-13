@@ -13,3 +13,5 @@ or
   <ref target="https://books.google.de/books?id=rhwaAQAAIAAJ">Google Books</ref>
 </biblStruct>    
 ```
+- Should the textparts you want to use for segmentation go accross paragraphs `<p>` (less than 10% or rather 5%), try using `<seg>` instead of `<div>`, to keep as much of the original layout as possible. 
+- If you find problematic files, see if there is an issue already attributed to those kind of files, e.g. "How to handle commentaries/translations/drama" in issues #201, #210 and #211.
