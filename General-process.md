@@ -12,7 +12,7 @@ create a branch and switch to it.
     `git branch <branch name>` (e.g. `git branch annette-issue155`)    
     `git checkout <branch name>`  
 - Now you can work on the file of the issue you assigned yourself to.  
-- Then commit your changes, use a descriptice message including the issue number and push them to GitHub.  
+- Then commit your changes, use a descriptive message including the issue number and push them to GitHub.  
     `git add -A`  
     `git commit -m “#155 Added @n=’pr’ attributes to several files”`  
     `git push origin <branch name>`    
