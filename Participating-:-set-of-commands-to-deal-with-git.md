@@ -23,6 +23,7 @@
 
 # Fixing an issue
 
+- Go to GitHub and choose one issue to work on. Assign this issue to yourself or write a comment stating this.
 - Go to your shell
 - Go to the directory where you cloned your repository
 - Do `git checkout master`
