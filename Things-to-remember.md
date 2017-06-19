@@ -27,3 +27,8 @@ we handled it in CSEL like in stoa0149b.stoa008.opp-lat1:
         <cRefPattern n="book" matchPattern="(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div[@type='edition']/tei:div[@n='$1'])"/>
       </refsDecl>
 ```
+
+- June 2017 we decided to mark up missing figures like this:
+<figure><graphic url="https://archive.org/stream/claudiiptolemae00ptolgoog#page/n92/mode/1up"/></figure>
+For missing tables add:
+<figure rend="table"><graphic url="https://archive.org/stream/claudiiptolemae00ptolgoog#page/n91/mode/1up"/></figure>
