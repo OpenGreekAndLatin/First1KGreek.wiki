@@ -29,6 +29,6 @@ we handled it in CSEL like in stoa0149b.stoa008.opp-lat1:
 ```
 
 - June 2017 we decided to mark up missing figures like this:
-<figure><graphic url="https://archive.org/stream/claudiiptolemae00ptolgoog#page/n92/mode/1up"/></figure>
+```<figure><graphic url="https://archive.org/stream/claudiiptolemae00ptolgoog#page/n92/mode/1up"/></figure>```
 For missing tables add:
-<figure rend="table"><graphic url="https://archive.org/stream/claudiiptolemae00ptolgoog#page/n91/mode/1up"/></figure>
+```<figure rend="table"><graphic url="https://archive.org/stream/claudiiptolemae00ptolgoog#page/n91/mode/1up"/></figure>```
