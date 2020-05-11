@@ -1,0 +1,1 @@
+Suggested [template](https://docs.google.com/document/d/16fZThJUuTwJJKFiJgi1cLW0ONKeVnE3MdqMHVdCcmDM/edit?usp=sharing) for new OGL headers
