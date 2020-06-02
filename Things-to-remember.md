@@ -1,3 +1,5 @@
+**Deprecated**
+
 Hallo everybody and thank you so much for helping out with this repository!
 
 Here is a little list of things to remember while working on a file, which will NOT show up when running the hook test since they don't affect CTS-compliance:
