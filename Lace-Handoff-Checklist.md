@@ -14,6 +14,8 @@
 
 - [ ] check for period at end of section (to avoid missing word drop out)
 
+- [ ] line breaks and special indentation 
+
 - [ ] special issues found on Trello card?
 
 - [ ] Update pick list and Trello card when complete
