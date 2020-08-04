@@ -4,7 +4,7 @@
 
 - [ ] fix body tags
 
-- [ ] create metadata files
+- [ ] create metadata files (if needed)
 
 - [ ] check catalog and CITE tables
 
