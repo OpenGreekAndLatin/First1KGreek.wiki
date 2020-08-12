@@ -4,6 +4,8 @@
 
 - [ ] fix body tags
 
+- [ ] add first page link as milestone (if not possible to link in header)
+
 - [ ] create metadata files (if needed)
 
 - [ ] check catalog and CITE tables
