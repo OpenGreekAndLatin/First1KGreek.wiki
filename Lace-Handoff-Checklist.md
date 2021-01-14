@@ -1,4 +1,4 @@
-- [ ] fix header: regularize terms and presentation (**Proofreading** versus **proofreader**; remove **urn.cts.greekLit.** from file name, etc.)
+- [ ] fix header: regularize terms and presentation (**Proofreading** versus **proofreader**; remove **urn.cts.greekLit.** from file name, etc.); always check file name (cut and paste means this is a common error) and check the book scan link
 
 - [ ] add or modify refsDecl
 
