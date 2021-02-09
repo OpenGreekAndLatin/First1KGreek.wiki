@@ -18,6 +18,6 @@
 
 - [ ] Update pick list and Trello card when complete
 
-- [ ] create metadata files (if needed)
+- [ ] request the creation of metadata files or create them (if needed)
 
 - [ ] create a Perseus [catalog pending](https://github.com/PerseusDL/catalog_pending/issues) issue for new editions
