@@ -20,4 +20,4 @@
 
 - [ ] create metadata files (if needed)
 
-- [ ] check catalog and CITE tables
+- [ ] create a catalog pending issue for new editions
