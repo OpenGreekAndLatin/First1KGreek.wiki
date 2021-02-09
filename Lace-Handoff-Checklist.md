@@ -20,4 +20,4 @@
 
 - [ ] create metadata files (if needed)
 
-- [ ] create a catalog pending issue for new editions
+- [ ] create a Perseus [catalog pending](https://github.com/PerseusDL/catalog_pending/issues) issue for new editions
