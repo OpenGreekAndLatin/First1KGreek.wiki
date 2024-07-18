@@ -1,5 +1,3 @@
-See also suggested [template](https://docs.google.com/document/d/16fZThJUuTwJJKFiJgi1cLW0ONKeVnE3MdqMHVdCcmDM/edit?usp=sharing) for new OGL headers.
-
 Mandatory information:
 
 ```
@@ -96,3 +94,5 @@ Mandatory information:
         </revisionDesc>
     </teiHeader>
 ````
+
+See also suggested [template](https://docs.google.com/document/d/16fZThJUuTwJJKFiJgi1cLW0ONKeVnE3MdqMHVdCcmDM/edit?usp=sharing) for new OGL headers.
