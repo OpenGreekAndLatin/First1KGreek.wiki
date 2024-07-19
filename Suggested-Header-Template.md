@@ -1,4 +1,6 @@
-Mandatory information:
+More detailed explanations below.
+
+## Mandatory information:
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
@@ -95,4 +97,39 @@ Mandatory information:
     </teiHeader>
 ````
 
+## Additional information
+### Canonical names 
+     
+These can be found by consulting the [Perseus Catalog](https://catalog.perseus.org). If not found via search, please [open an issue](https://github.com/PerseusDL/catalog_data/issues).
+
+### Credit and `<resp>` roles
+
+In the `<respStmt>`, the `<resp>` should employ [regularized language](https://github.com/OpenGreekAndLatin/First1KGreek/wiki/Responsibility-roles-and-credit) when possible.
+
+### Reference target
+
+This should be page level whenever possible. 
+Such as `<ref target="https://archive.org/details/in.ernet.dli.2015.515629/page/117/mode/2up">Internet Archive</ref>`
+
+### References Declaration
+
+This will be particular to each file. It is suggested that a work with a similar structure form the basis for others.
+
+Here is a sample three level refsDecl:
+````
+<refsDecl n="CTS">
+<cRefPattern n="section" matchPattern="(\w+).(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='']/tei:div[@n='']/tei:div[@n=''])">
+<p>This pointer pattern extracts book and chapter and section.</p>
+</cRefPattern>
+<cRefPattern n="chapter" matchPattern="(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='']/tei:div[@n=''])">
+<p>This pointer pattern extracts book and chapter.</p>
+</cRefPattern>
+<cRefPattern n="book" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n=''])">
+<p>This pointer pattern extracts book.</p>
+</cRefPattern>
+</refsDecl>
+````
+The n attribute is mandatory and should employ lower case. refsDecls are ordered from smallest container to largest. section | chapter | book in this example.
+
+More details:
 See also suggested [template](https://docs.google.com/document/d/16fZThJUuTwJJKFiJgi1cLW0ONKeVnE3MdqMHVdCcmDM/edit?usp=sharing) for new OGL headers.
