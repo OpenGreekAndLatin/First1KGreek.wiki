@@ -1,4 +1,4 @@
-More detailed explanations below.
+More [detailed explanations below](https://github.com/OpenGreekAndLatin/First1KGreek/wiki/Suggested-Header-Template#additional-information).
 
 ## Mandatory information:
 
