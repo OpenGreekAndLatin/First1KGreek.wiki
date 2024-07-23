@@ -11,14 +11,14 @@ More [detailed explanations below](https://github.com/OpenGreekAndLatin/First1KG
 <fileDesc>
 <titleStmt> 
 
-                <title></title> xml:lang attribute as needed
-                <author></author> xml:lang attribute as needed; canonical
-                <editor></editor> use role attribute for translator; expand initials
+                <title></title> <!--xml:lang attribute as needed; use print page title-->
+                <author></author> <!--xml:lang attribute as needed; canonical-->
+                <editor></editor> <!--use role attribute for translator; expand initials-->
               
-                <sponsor></sponsor> preferred but not required; use when funding is informal
-                <funder></funder> not required
+                <sponsor></sponsor> <!--preferred but not required; use when funding is informal-->
+                <funder></funder> <!--not required-->
 
-                <respStmt> (example for OGL work: may be modified as needed)
+                <respStmt> <!--(example for OGL work: may be modified as needed)-->
                     <resp>Published original versions of the electronic texts</resp>
                     <orgName ref="https://www.opengreekandlatin.org">Open Greek and Latin</orgName>
                     <persName role="principal">Gregory Crane</persName>
@@ -28,14 +28,14 @@ More [detailed explanations below](https://github.com/OpenGreekAndLatin/First1KG
                     <respStmt> repeat as necessary
                         <persName></persName>
                         <orgName></orgName>
-                        <resp></resp> predetermined language only
+                        <resp></resp> <!--limited vocabulary-->
                     </respStmt>
                     ....
                </titleStmt>
 
             <publicationStmt>
                 <authority></authority>
-                <idno type="filename"></idno> use xml file name
+                <idno type="filename"></idno> <!--use xml file name-->
                 <pubPlace></pubPlace>
                 <availability>
                 <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence>
@@ -45,33 +45,33 @@ More [detailed explanations below](https://github.com/OpenGreekAndLatin/First1KG
             <sourceDesc>
                 <biblStruct>
                     <monogr>
-                        <title></title> print edition title (if applicable); xml:lang attribute as needed
-                        <author></author> xml:lang attribute as needed; canonical
-                        <editor></editor> role="translator" attribute as needed; expand initials
+                        <title></title> <!--print edition title (if applicable); xml:lang attribute as needed-->
+                        <author></author> <!--xml:lang attribute as needed; canonical-->
+                        <editor></editor> <!--role="translator" attribute as needed; expand initials-->
                         <imprint>
                         <publisher></publisher>
                         <pubPlace></pubPlace>
-                        <date></date> use type="printing" attribute post-1922
+                        <date></date> <!--use type="printing" attribute post-1922-->
                         </imprint>
-                        <biblScope unit="volume"></biblScope> as needed
+                        <biblScope unit="volume"></biblScope> <!--as needed-->
                     </monogr>
-                          <series> as needed
+                          <series> <!--as needed-->
                               <title></title>
                           </series>
-                 <ref target="https://..."></ref> Internet Archive preferred
+                 <ref target="https://..."></ref> <!--Internet Archive preferred-->
                 </biblStruct>
             </sourceDesc>
         </fileDesc>
         
 <encodingDesc>
 
-<editorialDecl> note: the editorial declaration should be used whenever possible to describe markup practices; these are some sample elements and yours may vary; free text in a <p> tag also allowed
+<editorialDecl> <!--note: the editorial declaration should be used whenever possible to describe markup practices; these are some sample elements and yours may vary; free text in a <p> tag also allowed-->
 <quotation marks="none"/> 
 <normalization> 
-  <p></p> (example: Notes are not included. Language modernized.)
+  <p></p> <!--(example: Notes are not included. Language modernized.)-->
 </normalization>
 <correction>
-<p></p>  (example: <correction method="silent" status="medium"><p>Perseus OCR in house AbbyyFR; single pass proofreading</p></correction>)
+<p></p>  <!--(example: <correction method="silent" status="medium"><p>Perseus OCR in house AbbyyFR; single pass proofreading</p></correction>)-->
 </correction> 
 </editorialDecl>
 
@@ -85,14 +85,14 @@ More [detailed explanations below](https://github.com/OpenGreekAndLatin/First1KG
 </encodingDesc>
 
         <profileDesc>
-            <langUsage> modify as needed; primary language first; only one required
+            <langUsage> <!--modify as needed; primary language first; only one required-->
                 <language ident="eng">English</language>
                 <language ident="grc">Greek</language>
             </langUsage>
         </profileDesc>
 
         <revisionDesc>
-            <change when="" who=""></change> date in format YYYY-MM-DD; who is name or handle in desired format; change should be descriptive but succinct
+            <change when="" who=""></change> <!--date in format YYYY-MM-DD; who is name or handle in desired format; change should be descriptive but succinct-->
         </revisionDesc>
     </teiHeader>
 ````
